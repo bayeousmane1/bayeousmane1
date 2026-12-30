@@ -10,6 +10,11 @@ Chez **STMicroelectronics**, mon travail allait du banc de test au script Python
 
 Je poursuis aujourd’hui un **MSc à Epitech Lyon**, où je travaille sur le développement logiciel et l’analyse de données. J’y ai gardé un réflexe du laboratoire. Quand un résultat me surprend, je remonte à la mesure d’origine et je vérifie chaque étape du traitement.
 
+### Deux projets Android
+
+- **[TURÂTH](https://github.com/bayeousmane1/turath)** permet de lire et d’écouter des textes du patrimoine soufi sénégalais hors connexion. Pour travailler la récitation, le texte se révèle au rythme de la voix. [Questions et réponses](https://github.com/bayeousmane1/turath/discussions/categories/q-a)
+- **[TabShield Hybrid](https://github.com/bayeousmane1/TabShield-Hybrid)** est un client VPN en bêta. Il intègre WireGuard pour les profils personnels et affiche l’état du réseau et l’adresse IP publique après connexion.
+
 ### Domaines de travail
 
 | Domaine | Ce que je fais | Outils |
