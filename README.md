@@ -1,4 +1,4 @@
-![Baye Ousmane BEYE — Logiciel, données et électronique](./parcours.png)
+![Baye — Logiciel, données et électronique](./parcours.png)
 
 <p align="center">
   <a href="https://github.com/bayeousmane1/bayeousmane1/blob/main/PARCOURS.md"><strong>Mon parcours</strong></a> &nbsp; · &nbsp;

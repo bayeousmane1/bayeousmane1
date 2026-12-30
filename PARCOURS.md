@@ -1,6 +1,6 @@
 [← Profil](https://github.com/bayeousmane1)　·　[LinkedIn](https://www.linkedin.com/in/baye-ousmane-beye-b8b700239)
 
-# Parcours de Baye Ousmane BEYE
+# Parcours de Baye
 
 ## 2025 – 2027 · Epitech Lyon
 
